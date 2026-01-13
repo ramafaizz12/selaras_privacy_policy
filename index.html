@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kebijakan Privasi - Aplikasi Selaras</title>
+    <meta name="description" content="Kebijakan Privasi aplikasi Selaras untuk karyawan Bank Nusumma. Dikelola oleh Nusantara Bina Artha.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1a237e;
+            --primary-light: #534bae;
+            --primary-dark: #000051;
+            --secondary: #0288d1;
+            --accent: #ffd600;
+            --text-main: #2c3e50;
+            --text-muted: #7f8c8d;
+            --bg-body: #f8fafc;
+            --bg-card: rgba(255, 255, 255, 0.95);
+            --shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.7;
+            color: var(--text-main);
+            background: linear-gradient(135deg, #f0f4f8 0%, #d9e2ec 100%);
+            background-attachment: fixed;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            position: relative;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+            animation: fadeInDown 0.8s ease-out;
+        }
+
+        .app-logo {
+            width: 80px;
+            height: auto;
+            margin-bottom: 20px;
+            filter: drop-shadow(0 10px 20px rgba(26, 35, 126, 0.2));
+            animation: fadeInDown 0.8s ease-out;
+        }
+
+        h1 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 2.5rem;
+            color: var(--primary-dark);
+            margin-bottom: 10px;
+            letter-spacing: -0.5px;
+        }
+
+        .company-name {
+            color: var(--secondary);
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            letter-spacing: 2px;
+        }
+
+        .card {
+            background: var(--bg-card);
+            backdrop-filter: blur(10px);
+            border-radius: 24px;
+            padding: 50px;
+            box-shadow: var(--shadow);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            animation: fadeInUp 0.8s ease-out 0.2s both;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        section:last-child {
+            margin-bottom: 0;
+        }
+
+        h2 {
+            font-family: 'Outfit', sans-serif;
+            color: var(--primary);
+            font-size: 1.4rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #eef2f7;
+            display: inline-block;
+        }
+
+        p {
+            margin-bottom: 1.2rem;
+            text-align: justify;
+        }
+
+        ul {
+            list-style: none;
+            margin-bottom: 1.5rem;
+        }
+
+        li {
+            position: relative;
+            padding-left: 25px;
+            margin-bottom: 10px;
+        }
+
+        li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--secondary);
+            font-weight: bold;
+        }
+
+        .highlight {
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            padding-bottom: 40px;
+        }
+
+        .last-updated {
+            display: inline-block;
+            background: #eef2f7;
+            padding: 4px 12px;
+            border-radius: 20px;
+            margin-bottom: 20px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+
+        /* Animations */
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            body { padding: 10px; }
+            .card { padding: 30px 20px; }
+            h1 { font-size: 1.8rem; }
+            .logo-placeholder { width: 60px; height: 60px; font-size: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <img src="3.png" alt="Selaras Logo" class="app-logo">
+            <h1>Selaras</h1>
+            <div class="company-name">PT Nusantara Bina Artha</div>
+        </header>
+
+        <main class="card">
+            <div class="last-updated">Terakhir diperbarui: 13 Januari 2026</div>
+
+            <section>
+                <h2>1. Pendahuluan</h2>
+                <p>
+                    Aplikasi <span class="highlight">Selaras</span> ("Aplikasi") adalah platform manajemen sumber daya manusia (HRIS) internal yang dikembangkan oleh <span class="highlight">PT Nusantara Bina Artha</span> untuk digunakan secara eksklusif oleh karyawan <span class="highlight">Bank Nusumma</span>.
+                </p>
+                <p>
+                    Kami berkomitmen untuk melindungi privasi dan data pribadi karyawan kami. Kebijakan Privasi ini menjelaskan bagaimana kami mengumpulkan, menggunakan, dan melindungi informasi Anda saat Anda menggunakan aplikasi Selaras.
+                </p>
+            </section>
+
+            <section>
+                <h2>2. Informasi yang Kami Kumpulkan</h2>
+                <p>Dalam menjalankan fungsi HR, aplikasi ini mengumpulkan jenis data berikut:</p>
+                <ul>
+                    <li><strong>Informasi Identitas:</strong> Nama lengkap, Nomor Induk Karyawan (NIK), alamat email perusahaan, dan posisi jabatan.</li>
+                    <li><strong>Data Kehadiran & Lokasi:</strong> Koordinat GPS (saat melakukan absen), timestamp kehadiran, dan foto selfie (jika diperlukan untuk verifikasi).</li>
+                    <li><strong>Data Perangkat:</strong> Model perangkat, versi sistem operasi, dan identifier unik perangkat yang dikumpulkan secara otomatis melalui <span class="highlight">Firebase</span>.</li>
+                    <li><strong>Log Aktivitas:</strong> Interaksi pengguna dalam aplikasi untuk tujuan audit dan peningkatan layanan.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>3. Penggunaan Layanan Firebase</h2>
+                <p>
+                    Aplikasi Selaras terintegrasi dengan layanan <span class="highlight">Firebase</span> (oleh Google) untuk menyediakan fungsionalitas berikut:
+                </p>
+                <ul>
+                    <li><strong>Firebase Authentication:</strong> Untuk mengelola login yang aman bagi karyawan.</li>
+                    <li><strong>Cloud Firestore/Realtime Database:</strong> Untuk menyimpan data profil dan riwayat pekerjaan secara efisien.</li>
+                    <li><strong>Firebase Analytics & Crashlytics:</strong> Untuk memantau performa aplikasi dan memperbaiki kesalahan teknis.</li>
+                    <li><strong>Cloud Messaging:</strong> Untuk mengirimkan notifikasi internal terkait pekerjaan.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>4. Tujuan Pengolahan Data</h2>
+                <p>Data yang dikumpulkan diolah untuk kepentingan internal perusahaan, meliputi:</p>
+                <ul>
+                    <li>Verifikasi identitas dan keamanan akses aplikasi.</li>
+                    <li>Manajemen administrasi SDM (absen, cuti, lembur).</li>
+                    <li>Perhitungan payroll dan tunjangan karyawan.</li>
+                    <li>Evaluasi kinerja dan pelaporan internal manajemen.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>5. Keamanan Data</h2>
+                <p>
+                    Kami menerapkan standar keamanan teknis dan organisasional yang ketat untuk melindungi data Anda dari akses yang tidak sah, perubahan, atau penghapusan. Data disimpan di lingkungan cloud yang aman dengan enkripsi standar industri.
+                </p>
+            </section>
+
+            <section>
+                <h2>6. Hak Karyawan</h2>
+                <p>
+                    Sebagai pemilik data, karyawan berhak untuk mengakses informasi pribadi mereka melalui aplikasi, meminta perbaikan jika terdapat kesalahan data, atau menghubungi departemen <span class="highlight">Human Capital Development (HCD)</span> untuk klarifikasi terkait data mereka.
+                </p>
+            </section>
+
+            <section>
+                <h2>7. Hubungi Kami</h2>
+                <p>
+                    Jika Anda memiliki pertanyaan mengenai Kebijakan Privasi ini, silakan hubungi:
+                </p>
+                <p>
+                    <strong>PT Nusantara Bina Artha / Bank Nusumma</strong><br>
+                    Departemen Human Capital Development<br>
+                    Email: support@nbagroup.co.id
+                </p>
+            </section>
+        </main>
+
+        <footer>
+            &copy; 2026 PT Nusantara Bina Artha. Selaras App - Internal HR System.
+        </footer>
+    </div>
+
+</body>
+</html>
